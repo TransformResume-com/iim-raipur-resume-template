@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/iim-raipur-resume-template?ref=github)
 
-![IIM Raipur Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a22134-b073-7005-86bf-35b1e451b794/1796187638544.webp)
+![IIM Raipur Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a22134-b073-7005-86bf-35b1e451b794/1796187638544.webp)
 
 [Download the sample PDF](iim-raipur-resume-template.pdf)
 
